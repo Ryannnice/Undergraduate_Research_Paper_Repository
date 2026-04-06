@@ -1,0 +1,66 @@
+1. 根据膜电位的强度，机器人做出不同程度的反应
+	Giant Fier --> short/ long take off
+
+2. 优化武老师的群体voting策略：
+	attention-mechanism 节能，能在嵌入式机器人上应用
+3. Colias面对迫近物体，会向后躲避--因为LPLC2输出为正。
+	翻转模型：四个象限向心同时有输出，翻转模型被激活，Colias执行追踪。
+4. Colias中对比实验：
+	LGMD对平移，会转向
+	LPLC2对平移完全不反应
+5. Colias先模拟2017年Nature实验
+	固定机器人，展示运动
+6. Colias 通过ON对OFF的抑制作用后，对扩张实心物体反应，对空心物体（环）不反应
+
+
+
+蜜蜂角速度模型写入，识别速度
+
+
+模型定位？：
+1： 复原LPLC2（like Wu. et. al. ）？ --> 优点： “果蝇”算法的机器实现
+2：受到启发，自己的一套系统/纳入自己的系统？ 优点： 克服困难； 原创性
+
+
+和其他模型比较，给出统计数据
+新的机制为什么重要？multiple-->more detailed information-->precise behaviour
+新的模型是最好的，以往的模型可淘汰
+
+
+BRING ULTRA SELECTIVITY TO REAL-WORLD MICRO ROBOTS
+
+以上工作的算法、机制...都阻碍他们被真正应用于现实世界
+我们对此提出新的方法，将其首次bring to real physical world, 真正应用于real physical world.
+
+
+COMPARISON: Zhihua Wu, LPLC2 : 
+
+both are : 
+LPLC2
+real-time (still challenging when applied to real-world, especially in computing limited micro robots )
+robots
+
+our edge : 
+real-world --> machine intelligence
+limit computing resource --> micro chip (In real world embedded system, we do not use population voting strategy, instead using attention mechanism to facilitate machine intelligence)
+
+
+COMPARISON: Baohua Zhou, LPLC2 : 
+
+both are : 
+LPLC2
+collision detection
+
+our edge : 
+application to real world scene
+limit computing resource --> micro chip
+
+
+COMPARISON: Mu Hua
+
+both are : 
+LPLC2
+
+our edge : 
+attention mechanism --> practical, strong, multiple localization
+application
